@@ -17,16 +17,14 @@ html {
   --hero-width: 60%;
   --hero-padding: 2rem;
   --search-dimensions: 50px;
-  --desktop-bgimage: url("../images/download (2).jpg");
-  --phone-bgimage: url("../images/download (3).jpg");
+  --desktop-bgimage: url("../images/background.jpg");
 }
 
 body {
   width: 100vw;
   height: 100vh;
-  background: var(--bg-color);
   font-family: var(--family);
-  background: var(--desktop-bgimage) center/cover no-repeat;
+  background: var(--desktop-bgimage) center/cover no-repeat, var(--bg-color);
 }
 
 .nav-box {
@@ -164,9 +162,15 @@ p {
   :root {
     --family: Arial, Helvetica, sans-serif;
     --hero-color: rgba(255, 255, 255, 0.118);
+    --bg-color: linear-gradient(45deg, rgb(96, 96, 243), rgb(204, 39, 204));
+    --desktop-bgimage: url("../images/secondbackground.jpg");
     --hero-width: 60%;
     --hero-padding: 2rem;
     --search-dimensions: 45px;
+  }
+
+  body {
+    background: var(--desktop-bgimage) center/cover no-repeat, var(--bg-color);
   }
 
   .search-container:focus-within {
@@ -193,10 +197,15 @@ p {
   :root {
     --family: Arial, Helvetica, sans-serif;
     --hero-color: rgba(255, 255, 255, 0.118);
+    --bg-color: linear-gradient(45deg, rgb(96, 96, 243), rgb(204, 39, 204));
     --hero-width: 90%;
     --hero-padding: 2rem;
     --search-dimensions: 45px;
-    --desktop-bgimage: url("../images/download (3).jpg");
+    --desktop-bgimage: url("../images/secondbackground.jpg");
+  }
+
+  body {
+    background: var(--desktop-bgimage)center/cover no-repeat, var(--bg-color);
   }
 
   .search-container:focus-within {
