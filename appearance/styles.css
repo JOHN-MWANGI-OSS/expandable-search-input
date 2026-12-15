@@ -49,6 +49,30 @@ body {
   font-size: 1.2rem;
 }
 
+li a {
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+  text-transform: capitalize;
+  cursor: pointer;
+  line-height: 50px;
+  border-width: 0 0 2px 0;
+  border-style: solid;
+  border-color: transparent;
+  border-radius: 5px;
+  transition: border-color 0.3s ease-in-out;
+}
+
+li a:hover {
+  border-color: white;
+  background: var(--bg-color);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  transition: all 0.3s ease-in-out;
+}
+
 .logo {
   margin-right: auto;
   font-size: 2rem;
