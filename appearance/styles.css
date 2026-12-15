@@ -14,17 +14,20 @@ html {
   --family: Arial, Helvetica, sans-serif;
   --bg-color: linear-gradient(45deg, rgb(96, 96, 243), rgb(204, 39, 204));
   --hero-color: rgba(255, 255, 255, 0.118);
-  --hero-width: 60%;
-  --hero-padding: 2rem;
-  --search-dimensions: 50px;
+  --hero-width: 80%;
+  --hero-padding: 1.2rem;
+  --search-dimensions: 3.125rem;
   --desktop-bgimage: url("../images/background.jpg");
+  --search-size: 35px;
 }
 
 body {
   width: 100vw;
   height: 100vh;
   font-family: var(--family);
-  background: var(--desktop-bgimage) center/cover no-repeat, var(--bg-color);
+  background:
+    var(--desktop-bgimage) center/cover no-repeat,
+    var(--bg-color);
 }
 
 .nav-box {
@@ -77,6 +80,7 @@ body {
   background: transparent;
   font-weight: bold;
   color: white;
+  font-size: 1.2rem;
 }
 
 #search::placeholder {
@@ -96,22 +100,30 @@ body {
 .submit {
   background: var(--bg-color);
   border: none;
-  padding: 0.5rem;
   cursor: pointer;
   border-radius: 50%;
   flex: 0;
-  margin-right: 7.5px;
+  margin-right: 8px;
+  border-radius: 50%;
+  outline: 1px solid white;
+}
+
+.search-icon {
+  width: var(--search-size);
+  height: var(--search-size);
+  border-radius: 50%;
+  color: white;
 }
 
 .submit:focus {
   border: none;
-  outline: none;
+  outline: 1px solid white;;
 }
 
 .search-container:focus-within {
   width: 60%;
   border-radius: 50px;
-  transition: all 0.5s ease;
+  transition: width 0.5s ease;
 }
 
 .search-container:has(input:not(:placeholder-shown)) {
@@ -132,7 +144,7 @@ body {
   margin: 10rem auto;
 }
 
-span {
+.hero-card h1 span {
   background: var(--bg-color);
   background-clip: text;
   -webkit-background-clip: text;
@@ -164,13 +176,16 @@ p {
     --hero-color: rgba(255, 255, 255, 0.118);
     --bg-color: linear-gradient(45deg, rgb(96, 96, 243), rgb(204, 39, 204));
     --desktop-bgimage: url("../images/secondbackground.jpg");
-    --hero-width: 60%;
+    --hero-width: 80%;
     --hero-padding: 2rem;
     --search-dimensions: 45px;
+    --search-size: 30px;
   }
 
   body {
-    background: var(--desktop-bgimage) center/cover no-repeat, var(--bg-color);
+    background:
+      var(--desktop-bgimage) center/cover no-repeat,
+      var(--bg-color);
   }
 
   .search-container:focus-within {
@@ -185,7 +200,7 @@ p {
   }
 
   .submit {
-    margin-right: 6.8px;
+    margin-right: 7.2px;
   }
 }
 
@@ -201,11 +216,14 @@ p {
     --hero-width: 90%;
     --hero-padding: 2rem;
     --search-dimensions: 45px;
+    --search-size: 30px;
     --desktop-bgimage: url("../images/secondbackground.jpg");
   }
 
   body {
-    background: var(--desktop-bgimage)center/cover no-repeat, var(--bg-color);
+    background:
+      var(--desktop-bgimage) center/cover no-repeat,
+      var(--bg-color);
   }
 
   .search-container:focus-within {
