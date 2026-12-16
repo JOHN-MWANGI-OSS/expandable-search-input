@@ -173,6 +173,7 @@ li a:hover {
   -webkit-text-fill-color: transparent;
   font-weight: bold;
   font-size: 3rem;
+  text-transform: capitalize;
 }
 
 h1 {
