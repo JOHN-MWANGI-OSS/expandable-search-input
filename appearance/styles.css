@@ -30,6 +30,7 @@ body {
   display: flex;
   justify-content: space-between;
   flex-direction: column;
+  background: black;
 }
 
 .nav-box {
@@ -65,6 +66,7 @@ body {
 }
 
 .hero-card h1 span {
+  text-transform: capitalize;
   background: var(--bg-color);
   background-clip: text;
   -webkit-background-clip: text;
@@ -263,13 +265,18 @@ p {
 }
 
 #footer {
+  margin-top: 1rem;
   background: black;
   width: 100%;
   text-align: center;
   height: 100px;
+  border-width: 1px 0 0 0;
+  border-style: solid;
+  border-color: grey;
 }
 
 .footer-statement {
+  margin: 0;
   line-height: 100px;
   background: var(--bg-color);
   background-clip: text;
