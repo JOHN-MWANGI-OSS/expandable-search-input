@@ -263,9 +263,29 @@ p {
   border-color: grey;
 }
 
+.social-media-icons {
+  display: flex;
+  width: 100%;
+  height: 50px;
+  gap: 40px;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.social-media-icons button {
+  width: 50px;
+  height: 50px;
+  font-size: 1.5rem;
+  background: black;
+  color: white;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+}
+
 .footer-statement {
   margin: 0;
-  line-height: 100px;
   background: var(--bg-color);
   background-clip: text;
   -webkit-background-clip: text;
@@ -324,6 +344,31 @@ p {
   margin: 3rem auto;
 }
 
+.password-float button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  font-size: 1.8rem;
+  color: white;
+  background: transparent;
+  border: none;
+  right: 1px;
+  cursor:  pointer;
+}
+
+input[type="password"] {
+  padding: 1.4rem 40px 1.4rem 1.4rem;
+  border-radius: 10px;
+  width: 100%;
+  background: rgb(26, 25, 25);
+  color: white;
+  font-weight: bold;
+  font-size: 1.2rem;
+  border: 1px solid rgba(128, 128, 128, 0.444);
+}
+
 label {
   position: absolute;
   top: 50%;
@@ -337,10 +382,10 @@ label {
   color: transparent;
   -webkit-text-fill-color: transparent;
   pointer-events: none;
-  transition: transform 0.5s ease-in-out;
+  transition: transform 0.2s ease;
 }
 
-input:not([type="submit"]) {
+input:not([type="submit"], [type="password"]) {
   padding: 1.4rem;
   border-radius: 10px;
   width: 100%;
@@ -355,13 +400,13 @@ input:focus {
   outline: none;
 }
 
-input:not([type="submit"]):valid {
+input:not([type="submit"], [type="password"]):valid {
   border-width: 0 2px 0 0;
   border-style: solid;
   border-color: green;
 }
 
-input:not([type="submit"]):invalid {
+input:not([type="submit"], [type="password"]):invalid {
   border-width: 0 2px 0 0;
   border-style: solid;
   border-color: red;
@@ -396,6 +441,12 @@ input[type="submit"] {
     color: transparent;
     -webkit-text-fill-color: transparent;
     transition: all 0.3s ease-in-out;
+  }
+
+  .social-media-icons button:hover {
+    border-width: 3px 0 0 0;
+    border-style: solid;
+    border-color: white;
   }
 }
 
