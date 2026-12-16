@@ -4,6 +4,7 @@
   padding: 0;
   margin: 0;
   box-sizing: border-box;
+  scroll-behavior: smooth;
 }
 
 html {
@@ -186,6 +187,22 @@ p {
   font-weight: bold;
   margin: 2rem 0;
   color: white;
+}
+
+#footer {
+  background: black;
+  width: 100%;
+  text-align: center;
+  height: 100px;
+}
+
+.footer-statement {
+  line-height: 100px;
+  background: var(--bg-color);
+  background-clip: text;
+  -webkit-background-clip: text; 
+  color: transparent;
+  -webkit-text-fill-color: transparent;
 }
 
 @media screen and (max-width: 800px) {
