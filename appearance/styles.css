@@ -4,6 +4,9 @@
   padding: 0;
   margin: 0;
   box-sizing: border-box;
+  scroll-behavior: smooth;
+  scroll-margin-top: 3rem;
+  -webkit-tap-highlight-color: transparent;
 }
 
 html {
@@ -28,8 +31,10 @@ body {
   display: flex;
   justify-content: space-between;
   flex-direction: column;
+  background: black;
 }
 
+/* navigation section */
 .nav-box {
   background: var(--nav-bg);
   color: white;
@@ -38,50 +43,6 @@ body {
   height: 50px;
   position: fixed;
   z-index: 1;
-}
-
-.hero {
-  margin-top: 50px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--desktop-bgimage) center/cover no-repeat;
-  width: 100%;
-  height: calc(100vh - 50px);
-}
-
-.hero-card {
-  padding: var(--hero-padding);
-  width: var(--hero-width);
-  background-color: var(--hero-color);
-  border-radius: 20px;
-  border: 1px solid white;
-  box-shadow:
-    2px 2px 10px white,
-    -2px -2px 10px white;
-  backdrop-filter: blur(10px);
-}
-
-.hero-card h1 span {
-  background: var(--bg-color);
-  background-clip: text;
-  -webkit-background-clip: text;
-  color: transparent;
-  -webkit-text-fill-color: transparent;
-  font-weight: bold;
-  font-size: 3rem;
-}
-
-h1 {
-  text-align: center;
-  margin: 2rem 0;
-}
-
-p {
-  font-size: 1.2rem;
-  font-weight: bold;
-  margin: 2rem 0;
-  color: white;
 }
 
 .nav-items {
@@ -108,16 +69,6 @@ li a {
   transition: border-color 0.3s ease-in-out;
 }
 
-li a:hover {
-  border-color: white;
-  background: var(--bg-color);
-  background-clip: text;
-  -webkit-background-clip: text;
-  color: transparent;
-  -webkit-text-fill-color: transparent;
-  transition: all 0.3s ease-in-out;
-}
-
 .logo {
   text-transform: capitalize;
   margin-right: auto;
@@ -127,6 +78,52 @@ li a:hover {
   -webkit-background-clip: text;
   color: transparent;
   -webkit-text-fill-color: transparent;
+}
+
+/* hero section */
+.hero {
+  margin-top: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--desktop-bgimage) center/cover no-repeat;
+  width: 100%;
+  height: calc(100vh - 50px);
+}
+
+.hero-card {
+  padding: var(--hero-padding);
+  width: var(--hero-width);
+  background-color: var(--hero-color);
+  border-radius: 20px;
+  border: 1px solid white;
+  box-shadow:
+    2px 2px 10px white,
+    -2px -2px 10px white;
+  backdrop-filter: blur(10px);
+}
+
+.hero-card h1 span {
+  text-transform: capitalize;
+  background: var(--bg-color);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+  font-size: 3rem;
+}
+
+h1 {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+p {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 2rem 0;
+  color: white;
 }
 
 .search-container {
@@ -197,7 +194,7 @@ li a:hover {
   border-radius: 50px;
 }
 
-/* products section */
+/* product section */
 #products {
   background: var(--nav-bg);
   display: flex;
@@ -215,6 +212,9 @@ li a:hover {
   -webkit-background-clip: text;
   color: transparent;
   -webkit-text-fill-color: transparent;
+  font-weight: bold;
+  font-size: 3rem;
+  text-transform: capitalize;
 }
 
 .product-box {
@@ -257,6 +257,206 @@ li a:hover {
   padding: 2rem;
 }
 
+/* footer section */
+#footer {
+  margin-top: 1rem;
+  background: black;
+  width: 100%;
+  text-align: center;
+  height: 100px;
+  border-width: 1px 0 0 0;
+  border-style: solid;
+  border-color: grey;
+}
+
+.social-media-icons {
+  display: flex;
+  width: 100%;
+  height: 50px;
+  gap: 40px;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.social-media-icons button {
+  width: 50px;
+  height: 50px;
+  font-size: 1.5rem;
+  background: black;
+  color: white;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+}
+
+.footer-statement {
+  margin: 0;
+  background: var(--bg-color);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+/* login section for the login page */
+#login {
+  width: 100%;
+  margin-inline: auto;
+  height: calc(100vh - 50px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-container {
+  width: 50%;
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+.message {
+  background: var(--bg-color);
+  text-align: center;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0 0 2rem 0;
+  text-transform: capitalize;
+}
+
+.name-float {
+  position: relative;
+  height: max-content;
+  width: 80%;
+  margin: 3rem auto;
+}
+
+.email-float {
+  position: relative;
+  height: max-content;
+  width: 80%;
+  margin: 3rem auto;
+}
+
+.password-float {
+  position: relative;
+  height: max-content;
+  width: 80%;
+  margin: 3rem auto;
+}
+
+.password-float button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  font-size: 1.8rem;
+  color: white;
+  background: transparent;
+  border: none;
+  right: 1px;
+  cursor:  pointer;
+}
+
+input[type="password"] {
+  padding: 1.4rem 40px 1.4rem 1.4rem;
+  border-radius: 10px;
+  width: 100%;
+  background: rgb(26, 25, 25);
+  color: white;
+  font-weight: bold;
+  font-size: 1.2rem;
+  border: 1px solid rgba(128, 128, 128, 0.444);
+}
+
+label {
+  position: absolute;
+  top: 50%;
+  left: 5px;
+  transform: translateY(-50%);
+  font-weight: bold;
+  font-size: 1.5rem;
+  background: var(--bg-color);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  pointer-events: none;
+  transition: transform 0.2s ease;
+}
+
+input:not([type="submit"], [type="password"]) {
+  padding: 1.4rem;
+  border-radius: 10px;
+  width: 100%;
+  background: rgb(26, 25, 25);
+  color: white;
+  font-weight: bold;
+  font-size: 1.2rem;
+  border: 1px solid rgba(128, 128, 128, 0.444);
+}
+
+input:focus {
+  outline: none;
+}
+
+input:not([type="submit"], [type="password"]):valid {
+  border-width: 0 2px 0 0;
+  border-style: solid;
+  border-color: green;
+}
+
+input:not([type="submit"], [type="password"]):invalid {
+  border-width: 0 2px 0 0;
+  border-style: solid;
+  border-color: red;
+}
+
+input:focus-within + label,
+input:not(:placeholder-shown) + label {
+  top: 0;
+  left: 4px;
+  transform: translateY(-50%) scale(0.8);
+}
+
+input[type="submit"] {
+  background: var(--bg-color);
+  font-size: 1.5rem;
+  width: 50%;
+  padding: 1rem;
+  border-radius: 12px;
+  font-weight: bold;
+  margin-left: 25%;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+/* for devices whose input support hover */
+@media (hover: hover) {
+  li a:hover {
+    border-color: white;
+    background: var(--bg-color);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.3s ease-in-out;
+  }
+
+  .social-media-icons button:hover {
+    border-width: 3px 0 0 0;
+    border-style: solid;
+    border-color: white;
+  }
+}
+
+/*for screens sizes that are atmost 1240px, 1240px and below*/
 @media screen and (max-width: 1240px) {
   .men {
     display: grid;
@@ -278,7 +478,12 @@ li a:hover {
   }
 }
 
+/* for screens sizes that are atmost 860px, 860px and below */
 @media screen and (max-width: 860px) {
+  * {
+    scroll-margin-top: 3.8rem;
+  }
+
   html {
     font-size: 80%;
   }
@@ -315,9 +520,20 @@ li a:hover {
     width: 100%;
     grid-template-columns: 1fr;
   }
+
+  .login-container {
+    width: 70%;
+    border-radius: 10px;
+    padding: 1rem;
+  }
 }
 
+/* for media whose width is atmost 570px, width=570px or less  */
 @media screen and (max-width: 570px) {
+  * {
+    scroll-margin-top: 4.5rem;
+  }
+
   html {
     font-size: 62.5%;
   }
@@ -355,7 +571,7 @@ li a:hover {
     grid-template-columns: 1fr;
   }
 
-  .men {
+    .men {
     display: grid;
     grid-template-columns: 150px;
     place-items: center;
@@ -372,5 +588,11 @@ li a:hover {
   .women div > img {
     width: 150px;
     height: 150px;
+  }
+  
+  .login-container {
+    width: 90%;
+    border-radius: 10px;
+    padding: 1rem;
   }
 }
