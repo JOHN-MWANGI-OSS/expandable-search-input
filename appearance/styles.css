@@ -222,21 +222,27 @@ p {
   display: grid;
   width: 100%;
   place-items: center;
+  place-content: center;
   grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
 }
 
 .men {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, 300px);
   place-items: center;
   gap: 10px;
 }
 
 .women {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, 300px);
   gap: 10px;
+}
+
+.men div > img,
+.women div > img {
+  width: 300px;
+  height: 300px;
 }
 
 .title-women {
@@ -263,9 +269,29 @@ p {
   border-color: grey;
 }
 
+.social-media-icons {
+  display: flex;
+  width: 100%;
+  height: 50px;
+  gap: 40px;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.social-media-icons button {
+  width: 50px;
+  height: 50px;
+  font-size: 1.5rem;
+  background: black;
+  color: white;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+}
+
 .footer-statement {
   margin: 0;
-  line-height: 100px;
   background: var(--bg-color);
   background-clip: text;
   -webkit-background-clip: text;
@@ -324,6 +350,31 @@ p {
   margin: 3rem auto;
 }
 
+.password-float button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  font-size: 1.8rem;
+  color: white;
+  background: transparent;
+  border: none;
+  right: 1px;
+  cursor:  pointer;
+}
+
+input[type="password"] {
+  padding: 1.4rem 40px 1.4rem 1.4rem;
+  border-radius: 10px;
+  width: 100%;
+  background: rgb(26, 25, 25);
+  color: white;
+  font-weight: bold;
+  font-size: 1.2rem;
+  border: 1px solid rgba(128, 128, 128, 0.444);
+}
+
 label {
   position: absolute;
   top: 50%;
@@ -337,10 +388,10 @@ label {
   color: transparent;
   -webkit-text-fill-color: transparent;
   pointer-events: none;
-  transition: transform 0.5s ease-in-out;
+  transition: transform 0.2s ease;
 }
 
-input:not([type="submit"]) {
+input:not([type="submit"], [type="password"]) {
   padding: 1.4rem;
   border-radius: 10px;
   width: 100%;
@@ -355,13 +406,13 @@ input:focus {
   outline: none;
 }
 
-input:not([type="submit"]):valid {
+input:not([type="submit"], [type="password"]):valid {
   border-width: 0 2px 0 0;
   border-style: solid;
   border-color: green;
 }
 
-input:not([type="submit"]):invalid {
+input:not([type="submit"], [type="password"]):invalid {
   border-width: 0 2px 0 0;
   border-style: solid;
   border-color: red;
@@ -404,6 +455,7 @@ input[type="submit"] {
 .account a:active {
   color: white;
 }
+
 /* for devices whose input support hover */
 @media (hover: hover) {
   li a:hover {
@@ -418,6 +470,34 @@ input[type="submit"] {
 
   .account a:hover {
     transform: scale(1.1);
+  }
+
+  .social-media-icons button:hover {
+    border-width: 3px 0 0 0;
+    border-style: solid;
+    border-color: white;
+  }
+}
+
+/*for screens sizes that are atmost 1240px, 1240px and below*/
+@media screen and (max-width: 1240px) {
+  .men {
+    display: grid;
+    grid-template-columns: repeat(2, 200px);
+    place-items: center;
+    gap: 10px;
+  }
+
+  .women {
+    display: grid;
+    grid-template-columns: repeat(2, 200px);
+    gap: 10px;
+  }
+
+  .men div > img,
+  .women div > img {
+    width: 200px;
+    height: 200px;
   }
 }
 
@@ -461,10 +541,7 @@ input[type="submit"] {
     margin-top: 2rem;
     display: grid;
     width: 100%;
-    place-items: center;
     grid-template-columns: 1fr;
-    grid-template-rows: 1fr;
-    gap: 20px;
   }
 
   .login-container {
@@ -514,16 +591,28 @@ input[type="submit"] {
     margin-top: 2rem;
     display: grid;
     width: 100%;
-    place-items: center;
     grid-template-columns: 1fr;
-    gap: 20px;
   }
 
-  img[width="200"] {
+    .men {
+    display: grid;
+    grid-template-columns: 150px;
+    place-items: center;
+    gap: 10px;
+  }
+
+  .women {
+    display: grid;
+    grid-template-columns: 150px;
+    gap: 10px;
+  }
+
+  .men div > img,
+  .women div > img {
     width: 150px;
     height: 150px;
   }
-
+  
   .login-container {
     width: 90%;
     border-radius: 10px;
