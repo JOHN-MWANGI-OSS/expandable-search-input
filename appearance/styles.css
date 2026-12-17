@@ -197,6 +197,7 @@ li a:hover {
   border-radius: 50px;
 }
 
+/* products section */
 #products {
   background: var(--nav-bg);
   display: flex;
@@ -221,21 +222,27 @@ li a:hover {
   display: grid;
   width: 100%;
   place-items: center;
+  place-content: center;
   grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
 }
 
 .men {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, 300px);
   place-items: center;
   gap: 10px;
 }
 
 .women {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, 300px);
   gap: 10px;
+}
+
+.men div > img,
+.women div > img {
+  width: 300px;
+  height: 300px;
 }
 
 .title-women {
@@ -248,6 +255,27 @@ li a:hover {
   grid-column: 1 / span 2;
   text-align: center;
   padding: 2rem;
+}
+
+@media screen and (max-width: 1240px) {
+  .men {
+    display: grid;
+    grid-template-columns: repeat(2, 200px);
+    place-items: center;
+    gap: 10px;
+  }
+
+  .women {
+    display: grid;
+    grid-template-columns: repeat(2, 200px);
+    gap: 10px;
+  }
+
+  .men div > img,
+  .women div > img {
+    width: 200px;
+    height: 200px;
+  }
 }
 
 @media screen and (max-width: 860px) {
@@ -285,10 +313,7 @@ li a:hover {
     margin-top: 2rem;
     display: grid;
     width: 100%;
-    place-items: center;
     grid-template-columns: 1fr;
-    grid-template-rows: 1fr;
-    gap: 20px;
   }
 }
 
@@ -327,9 +352,25 @@ li a:hover {
     margin-top: 2rem;
     display: grid;
     width: 100%;
-    place-items: center;
     grid-template-columns: 1fr;
-    gap: 20px;
+  }
+
+  .men {
+    display: grid;
+    grid-template-columns: 150px;
+    place-items: center;
+    gap: 10px;
+  }
+
+  .women {
+    display: grid;
+    grid-template-columns: 150px;
+    gap: 10px;
+  }
+
+  .men div > img,
+  .women div > img {
+    width: 150px;
+    height: 150px;
   }
 }
-
